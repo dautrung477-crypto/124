@@ -1,0 +1,678 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 14 (filtered)">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:10.0pt;
+	margin-left:0cm;
+	line-height:115%;
+	font-size:11.0pt;
+	font-family:"Calibri","sans-serif";}
+.MsoChpDefault
+	{font-family:"Calibri","sans-serif";}
+.MsoPapDefault
+	{margin-bottom:10.0pt;
+	line-height:115%;}
+@page WordSection1
+	{size:21.0cm 419.6pt;
+	margin:3.0cm 3.0cm 3.0cm 3.0cm;}
+div.WordSection1
+	{page:WordSection1;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US>
+
+<div class=WordSection1>
+
+<p class=MsoNormal>&lt;!DOCTYPE html&gt;</p>
+
+<p class=MsoNormal>&lt;html lang=&quot;vi&quot;&gt;</p>
+
+<p class=MsoNormal>&lt;head&gt;</p>
+
+<p class=MsoNormal>    &lt;meta charset=&quot;UTF-8&quot;&gt;</p>
+
+<p class=MsoNormal>    &lt;meta name=&quot;viewport&quot;
+content=&quot;width=device-width, initial-scale=1.0&quot;&gt;</p>
+
+<p class=MsoNormal>    &lt;title&gt;Th&#7921;c &#272;&#417;n Món &#258;n -
+T&#432;&#417;i Ngon M&#7895;i Ngày&lt;/title&gt;</p>
+
+<p class=MsoNormal>    &lt;style&gt;</p>
+
+<p class=MsoNormal>        /* --- PH&#7846;N CSS: &#272;&#7882;NH HÌNH GIAO DI&#7878;N
+--- */</p>
+
+<p class=MsoNormal>        :root {</p>
+
+<p class=MsoNormal>            --primary-color: #ff6b6b;</p>
+
+<p class=MsoNormal>            --text-color: #2d3436;</p>
+
+<p class=MsoNormal>            --bg-color: #fafafa;</p>
+
+<p class=MsoNormal>            --card-bg: #ffffff;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        * {</p>
+
+<p class=MsoNormal>            box-sizing: border-box;</p>
+
+<p class=MsoNormal>            margin: 0;</p>
+
+<p class=MsoNormal>            padding: 0;</p>
+
+<p class=MsoNormal>            font-family: 'Segoe UI', Tahoma, Geneva,
+Verdana, sans-serif;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        body {</p>
+
+<p class=MsoNormal>            background-color: var(--bg-color);</p>
+
+<p class=MsoNormal>            color: var(--text-color);</p>
+
+<p class=MsoNormal>            padding-bottom: 60px;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        /* Tiêu &#273;&#7873; trang */</p>
+
+<p class=MsoNormal>        header {</p>
+
+<p class=MsoNormal>            text-align: center;</p>
+
+<p class=MsoNormal>            padding: 40px 20px;</p>
+
+<p class=MsoNormal>            background: white;</p>
+
+<p class=MsoNormal>            box-shadow: 0 4px 12px rgba(0,0,0,0.05);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        header h1 {</p>
+
+<p class=MsoNormal>            font-size: 2.5rem;</p>
+
+<p class=MsoNormal>            color: var(--text-color);</p>
+
+<p class=MsoNormal>            margin-bottom: 10px;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        header h1 span {</p>
+
+<p class=MsoNormal>            color: var(--primary-color);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        header p {</p>
+
+<p class=MsoNormal>            color: #7f8c8d;</p>
+
+<p class=MsoNormal>            font-size: 1.1rem;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        /* B&#7897; l&#7885;c món &#259;n */</p>
+
+<p class=MsoNormal>        .categories {</p>
+
+<p class=MsoNormal>            display: flex;</p>
+
+<p class=MsoNormal>            justify-content: center;</p>
+
+<p class=MsoNormal>            gap: 15px;</p>
+
+<p class=MsoNormal>            margin: 30px 0;</p>
+
+<p class=MsoNormal>            flex-wrap: wrap;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .category-btn {</p>
+
+<p class=MsoNormal>            background: white;</p>
+
+<p class=MsoNormal>            border: 2px solid #dfe6e9;</p>
+
+<p class=MsoNormal>            padding: 8px 20px;</p>
+
+<p class=MsoNormal>            font-size: 1rem;</p>
+
+<p class=MsoNormal>            font-weight: 600;</p>
+
+<p class=MsoNormal>            border-radius: 30px;</p>
+
+<p class=MsoNormal>            cursor: pointer;</p>
+
+<p class=MsoNormal>            transition: all 0.2s ease;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .category-btn:hover, .category-btn.active {</p>
+
+<p class=MsoNormal>            background: var(--primary-color);</p>
+
+<p class=MsoNormal>            border-color: var(--primary-color);</p>
+
+<p class=MsoNormal>            color: white;</p>
+
+<p class=MsoNormal>            box-shadow: 0 4px 10px rgba(255, 107, 107, 0.3);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        /* L&#432;&#7899;i hi&#7875;n th&#7883; món &#259;n
+*/</p>
+
+<p class=MsoNormal>        .menu-grid {</p>
+
+<p class=MsoNormal>            display: grid;</p>
+
+<p class=MsoNormal>            grid-template-columns: repeat(auto-fill,
+minmax(280px, 1fr));</p>
+
+<p class=MsoNormal>            gap: 30px;</p>
+
+<p class=MsoNormal>            max-width: 1200px;</p>
+
+<p class=MsoNormal>            margin: 0 auto;</p>
+
+<p class=MsoNormal>            padding: 0 20px;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .menu-item {</p>
+
+<p class=MsoNormal>            background: var(--card-bg);</p>
+
+<p class=MsoNormal>            border-radius: 16px;</p>
+
+<p class=MsoNormal>            overflow: hidden;</p>
+
+<p class=MsoNormal>            box-shadow: 0 6px 18px rgba(0,0,0,0.04);</p>
+
+<p class=MsoNormal>            transition: transform 0.3s ease, box-shadow 0.3s
+ease;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .menu-item:hover {</p>
+
+<p class=MsoNormal>            transform: translateY(-6px);</p>
+
+<p class=MsoNormal>            box-shadow: 0 12px 24px rgba(0,0,0,0.1);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        /* Hình &#7843;nh món &#259;n */</p>
+
+<p class=MsoNormal>        .item-image {</p>
+
+<p class=MsoNormal>            width: 100%;</p>
+
+<p class=MsoNormal>            height: 200px;</p>
+
+<p class=MsoNormal>            position: relative;</p>
+
+<p class=MsoNormal>            overflow: hidden;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .item-image img {</p>
+
+<p class=MsoNormal>            width: 100%;</p>
+
+<p class=MsoNormal>            height: 100%;</p>
+
+<p class=MsoNormal>            object-fit: cover;</p>
+
+<p class=MsoNormal>            transition: transform 0.5s ease;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .menu-item:hover .item-image img {</p>
+
+<p class=MsoNormal>            transform: scale(1.08);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .tag {</p>
+
+<p class=MsoNormal>            position: absolute;</p>
+
+<p class=MsoNormal>            top: 15px;</p>
+
+<p class=MsoNormal>            left: 15px;</p>
+
+<p class=MsoNormal>            background: rgba(255, 255, 255, 0.9);</p>
+
+<p class=MsoNormal>            padding: 4px 12px;</p>
+
+<p class=MsoNormal>            border-radius: 20px;</p>
+
+<p class=MsoNormal>            font-size: 0.8rem;</p>
+
+<p class=MsoNormal>            font-weight: 700;</p>
+
+<p class=MsoNormal>            color: var(--primary-color);</p>
+
+<p class=MsoNormal>            text-transform: uppercase;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        /* Thông tin món &#259;n */</p>
+
+<p class=MsoNormal>        .item-details {</p>
+
+<p class=MsoNormal>            padding: 20px;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .item-title-row {</p>
+
+<p class=MsoNormal>            display: flex;</p>
+
+<p class=MsoNormal>            justify-content: space-between;</p>
+
+<p class=MsoNormal>            align-items: flex-start;</p>
+
+<p class=MsoNormal>            margin-bottom: 10px;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .item-title {</p>
+
+<p class=MsoNormal>            font-size: 1.25rem;</p>
+
+<p class=MsoNormal>            font-weight: 700;</p>
+
+<p class=MsoNormal>            color: var(--text-color);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .item-price {</p>
+
+<p class=MsoNormal>            font-size: 1.2rem;</p>
+
+<p class=MsoNormal>            font-weight: 700;</p>
+
+<p class=MsoNormal>            color: var(--primary-color);</p>
+
+<p class=MsoNormal>            white-space: nowrap;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .item-description {</p>
+
+<p class=MsoNormal>            color: #718093;</p>
+
+<p class=MsoNormal>            font-size: 0.95rem;</p>
+
+<p class=MsoNormal>            line-height: 1.5;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>    &lt;/style&gt;</p>
+
+<p class=MsoNormal>&lt;/head&gt;</p>
+
+<p class=MsoNormal>&lt;body&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    &lt;header&gt;</p>
+
+<p class=MsoNormal>        &lt;h1&gt;Góc &lt;span&gt;&#7848;m Th&#7921;c&lt;/span&gt;&lt;/h1&gt;</p>
+
+<p class=MsoNormal>        &lt;p&gt;Khám phá menu &#273;a d&#7841;ng t&#7915;
+nh&#7919;ng nguyên li&#7879;u t&#432;&#417;i ngon nh&#7845;t trong
+ngày&lt;/p&gt;</p>
+
+<p class=MsoNormal>    &lt;/header&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    &lt;div class=&quot;categories&quot;&gt;</p>
+
+<p class=MsoNormal>        &lt;button class=&quot;category-btn active&quot;
+onclick=&quot;filterMenu('all')&quot;&gt;T&#7845;t C&#7843;&lt;/button&gt;</p>
+
+<p class=MsoNormal>        &lt;button class=&quot;category-btn&quot;
+onclick=&quot;filterMenu('main')&quot;&gt;Món Chính&lt;/button&gt;</p>
+
+<p class=MsoNormal>        &lt;button class=&quot;category-btn&quot;
+onclick=&quot;filterMenu('dessert')&quot;&gt;Tráng Mi&#7879;ng&lt;/button&gt;</p>
+
+<p class=MsoNormal>        &lt;button class=&quot;category-btn&quot;
+onclick=&quot;filterMenu('drink')&quot;&gt;&#272;&#7891; U&#7889;ng&lt;/button&gt;</p>
+
+<p class=MsoNormal>    &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    &lt;main class=&quot;menu-grid&quot;
+id=&quot;menu-container&quot;&gt;&lt;/main&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    &lt;script&gt;</p>
+
+<p class=MsoNormal>        // 1. Danh sách các món &#259;n (B&#7841;n có th&#7875;
+d&#7877; dàng s&#7917;a tên, giá, mô t&#7843; và link &#7843;nh t&#7841;i
+&#273;ây)</p>
+
+<p class=MsoNormal>        const menuItems = [</p>
+
+<p class=MsoNormal>            {</p>
+
+<p class=MsoNormal>                id: 1,</p>
+
+<p class=MsoNormal>                title: &quot;Ph&#7903; Bò Tái
+L&#259;n&quot;,</p>
+
+<p class=MsoNormal>                category: &quot;main&quot;,</p>
+
+<p class=MsoNormal>                price: &quot;65.000&#273;&quot;,</p>
+
+<p class=MsoNormal>                desc: &quot;Bánh ph&#7903; m&#7873;m dai hòa
+quy&#7879;n cùng n&#432;&#7899;c dùng thanh ng&#7885;t ninh t&#7915;
+x&#432;&#417;ng &#7889;ng và th&#7883;t bò tái áp ch&#7843;o th&#417;m l&#7915;ng.&quot;,</p>
+
+<p class=MsoNormal>                img:
+&quot;https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?w=500&quot;</p>
+
+<p class=MsoNormal>            },</p>
+
+<p class=MsoNormal>            {</p>
+
+<p class=MsoNormal>                id: 2,</p>
+
+<p class=MsoNormal>                title: &quot;Bánh Mì Th&#7883;t N&#432;&#7899;ng&quot;,</p>
+
+<p class=MsoNormal>                category: &quot;main&quot;,</p>
+
+<p class=MsoNormal>                price: &quot;30.000&#273;&quot;,</p>
+
+<p class=MsoNormal>                desc: &quot;Bánh mì giòn r&#7909;m k&#7865;p
+th&#7883;t heo n&#432;&#7899;ng s&#7843; &#273;&#7853;m v&#7883;, kèm d&#432;a
+góp chua ng&#7885;t và n&#432;&#7899;c s&#7889;t &#273;&#7863;c ch&#7871;.&quot;,</p>
+
+<p class=MsoNormal>                img:
+&quot;https://images.unsplash.com/photo-1600454021970-351eff4a6554?w=500&quot;</p>
+
+<p class=MsoNormal>            },</p>
+
+<p class=MsoNormal>            {</p>
+
+<p class=MsoNormal>                id: 3,</p>
+
+<p class=MsoNormal>                title: &quot;Bánh Flan Caramen&quot;,</p>
+
+<p class=MsoNormal>                category: &quot;dessert&quot;,</p>
+
+<p class=MsoNormal>                price: &quot;25.000&#273;&quot;,</p>
+
+<p class=MsoNormal>                desc: &quot;V&#7883; béo ng&#7853;y c&#7911;a
+tr&#7913;ng s&#7919;a k&#7871;t h&#7907;p hoàn h&#7843;o v&#7899;i l&#7899;p s&#7889;t
+caramen &#273;&#7855;ng nh&#7865;, th&#417;m h&#432;&#417;ng cà phê.&quot;,</p>
+
+<p class=MsoNormal>                img:
+&quot;https://images.unsplash.com/photo-1541783245831-57d6fb0926d3?w=500&quot;</p>
+
+<p class=MsoNormal>            },</p>
+
+<p class=MsoNormal>            {</p>
+
+<p class=MsoNormal>                id: 4,</p>
+
+<p class=MsoNormal>                title: &quot;Cà Phê Mu&#7889;i&quot;,</p>
+
+<p class=MsoNormal>                category: &quot;drink&quot;,</p>
+
+<p class=MsoNormal>                price: &quot;35.000&#273;&quot;,</p>
+
+<p class=MsoNormal>                desc: &quot;S&#7921; k&#7871;t h&#7907;p
+&#273;&#7897;c &#273;áo gi&#7919;a v&#7883; &#273;&#7855;ng c&#7911;a cà phê
+phin truy&#7873;n th&#7889;ng và l&#7899;p kem m&#7863;n béo ng&#7853;y.&quot;,</p>
+
+<p class=MsoNormal>                img: &quot;https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=500&quot;</p>
+
+<p class=MsoNormal>            },</p>
+
+<p class=MsoNormal>            {</p>
+
+<p class=MsoNormal>                id: 5,</p>
+
+<p class=MsoNormal>                title: &quot;C&#417;m T&#7845;m S&#432;&#7901;n
+Bì Ch&#7843;&quot;,</p>
+
+<p class=MsoNormal>                category: &quot;main&quot;,</p>
+
+<p class=MsoNormal>                price: &quot;55.000&#273;&quot;,</p>
+
+<p class=MsoNormal>                desc: &quot;S&#432;&#7901;n n&#432;&#7899;ng
+m&#7853;t ong th&#417;m ph&#7913;c &#259;n kèm v&#7899;i bì thính, ch&#7843; tr&#7913;ng
+h&#7845;p và n&#432;&#7899;c m&#7855;m chua ng&#7885;t k&#7865;o &#273;&#7863;c
+tr&#432;ng.&quot;,</p>
+
+<p class=MsoNormal>                img:
+&quot;https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500&quot;</p>
+
+<p class=MsoNormal>            },</p>
+
+<p class=MsoNormal>            {</p>
+
+<p class=MsoNormal>                id: 6,</p>
+
+<p class=MsoNormal>                title: &quot;Trà &#272;ào Cam S&#7843;&quot;,</p>
+
+<p class=MsoNormal>                category: &quot;drink&quot;,</p>
+
+<p class=MsoNormal>                price: &quot;40.000&#273;&quot;,</p>
+
+<p class=MsoNormal>                desc: &quot;Th&#7913;c u&#7889;ng gi&#7843;i
+nhi&#7879;t s&#7843;ng khoái v&#7899;i h&#432;&#417;ng v&#7883; thanh ng&#7885;t
+c&#7911;a &#273;ào, v&#7883; chua d&#7883;u c&#7911;a cam t&#432;&#417;i và
+h&#432;&#417;ng s&#7843; n&#7891;ng nàn.&quot;,</p>
+
+<p class=MsoNormal>                img: &quot;https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=500&quot;</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>        ];</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // 2. Hàm hi&#7875;n th&#7883; món &#259;n lên trang
+web</p>
+
+<p class=MsoNormal>        function displayMenu(items) {</p>
+
+<p class=MsoNormal>            const menuContainer =
+document.getElementById('menu-container');</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Xóa danh sách c&#361; tr&#432;&#7899;c khi n&#7841;p
+danh sách m&#7899;i</p>
+
+<p class=MsoNormal>            menuContainer.innerHTML = &quot;&quot;;</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            items.forEach(item =&gt; {</p>
+
+<p class=MsoNormal>                // &#272;&#7893;i nhãn hi&#7875;n th&#7883;
+danh m&#7909;c</p>
+
+<p class=MsoNormal>                let categoryLabel = item.category === 'main'
+? 'Món chính' : item.category === 'dessert' ? 'Tráng mi&#7879;ng' : '&#272;&#7891;
+u&#7889;ng';</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                menuContainer.innerHTML += `</p>
+
+<p class=MsoNormal>                    &lt;article
+class=&quot;menu-item&quot;&gt;</p>
+
+<p class=MsoNormal>                        &lt;div
+class=&quot;item-image&quot;&gt;</p>
+
+<p class=MsoNormal>                            &lt;span
+class=&quot;tag&quot;&gt;${categoryLabel}&lt;/span&gt;</p>
+
+<p class=MsoNormal>                            &lt;img
+src=&quot;${item.img}&quot; alt=&quot;${item.title}&quot;&gt;</p>
+
+<p class=MsoNormal>                        &lt;/div&gt;</p>
+
+<p class=MsoNormal>                        &lt;div
+class=&quot;item-details&quot;&gt;</p>
+
+<p class=MsoNormal>                            &lt;div
+class=&quot;item-title-row&quot;&gt;</p>
+
+<p class=MsoNormal>                                &lt;h3
+class=&quot;item-title&quot;&gt;${item.title}&lt;/h3&gt;</p>
+
+<p class=MsoNormal>                                &lt;span
+class=&quot;item-price&quot;&gt;${item.price}&lt;/span&gt;</p>
+
+<p class=MsoNormal>                            &lt;/div&gt;</p>
+
+<p class=MsoNormal>                            &lt;p
+class=&quot;item-description&quot;&gt;${item.desc}&lt;/p&gt;</p>
+
+<p class=MsoNormal>                        &lt;/div&gt;</p>
+
+<p class=MsoNormal>                    &lt;/article&gt;</p>
+
+<p class=MsoNormal>                `;</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // 3. X&#7917; lý b&#7897; l&#7885;c (Khi b&#7845;m
+nút phân lo&#7841;i)</p>
+
+<p class=MsoNormal>        function filterMenu(category) {</p>
+
+<p class=MsoNormal>            // C&#7853;p nh&#7853;t l&#7841;i tr&#7841;ng
+thái nút &#273;ang &#273;&#432;&#7907;c ch&#7885;n (Active)</p>
+
+<p class=MsoNormal>            const buttons =
+document.querySelectorAll('.category-btn');</p>
+
+<p class=MsoNormal>            buttons.forEach(btn =&gt;
+btn.classList.remove('active'));</p>
+
+<p class=MsoNormal>            event.target.classList.add('active');</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            // L&#7885;c d&#7919; li&#7879;u d&#7921;a trên
+danh m&#7909;c &#273;&#432;&#7907;c ch&#7885;n</p>
+
+<p class=MsoNormal>            if (category === 'all') {</p>
+
+<p class=MsoNormal>                displayMenu(menuItems);</p>
+
+<p class=MsoNormal>            } else {</p>
+
+<p class=MsoNormal>                const filteredItems = menuItems.filter(item
+=&gt; item.category === category);</p>
+
+<p class=MsoNormal>                displayMenu(filteredItems);</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // 4. T&#7921; &#273;&#7897;ng ch&#7841;y hi&#7875;n
+th&#7883; t&#7845;t c&#7843; món &#259;n khi v&#7915;a m&#7903; trang web</p>
+
+<p class=MsoNormal>        window.addEventListener('DOMContentLoaded', () =&gt;
+{</p>
+
+<p class=MsoNormal>            displayMenu(menuItems);</p>
+
+<p class=MsoNormal>        });</p>
+
+<p class=MsoNormal>    &lt;/script&gt;</p>
+
+<p class=MsoNormal>&lt;/body&gt;</p>
+
+<p class=MsoNormal>&lt;/html&gt;</p>
+
+</div>
+
+</body>
+
+</html>
